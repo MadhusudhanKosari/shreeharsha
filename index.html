@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LOGIN PAGE -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="heart-bg">❤️</div>
+            <h1 class="login-title">🔐 For My Love Only</h1>
+            <p class="login-sub">Type the special name to enter...</p>
+            <input type="text" id="passwordInput" class="login-input" placeholder="Enter name here" autocomplete="off">
+            <button id="loginBtn" class="login-btn">Open the Door 🚪✨</button>
+            <p class="demo-hint">✨ My help for you to login: type <span class="highlight-text">"venky"</span> and click</p>
+            <div id="loginError" class="error-message hidden">❌ Only Venky can enter!</div>
+        </div>
+    </div>
+
+    <!-- MAIN BIRTHDAY PAGE (Hidden until login) -->
+    <div id="mainPage" class="page">
+        <!-- Happy Birthday Popup (Shows automatically) -->
+        <div id="birthdayPopup" class="popup">
+            <div class="popup-content">
+                <span class="close-popup" id="closePopup">×</span>
+                <div class="popup-emoji">🎂🎈🎉</div>
+                <h2 class="popup-title">HAPPY BIRTHDAY BAVA❤️! 🥳</h2>
+                <p class="popup-text">My love, my life, my favorite person</p>
+                <button id="popupBtn" class="popup-action">Begin the celebration →</button>
+            </div>
+        </div>
+
+        <!-- Main content (hidden until popup closed) -->
+        <div id="mainContent" class="main-content hidden">
+            <!-- SURPRISE BUTTON -->
+            <div class="surprise-section">
+                <h2 class="surprise-question">Ready for something special?</h2>
+                <button id="surpriseRevealBtn" class="surprise-btn">
+                    ✨ Click here to view your surprise ✨
+                </button>
+            </div>
+
+            <!-- MAGICAL CAKE SECTION (Hidden initially) -->
+            <div id="magicalCakeSection" class="cake-section hidden">
+                <div class="cake-container">
+                    <h3 class="cake-title">🎂 Your Magical Birthday Cake 🎂</h3>
+                    <div class="cake">
+                        <div class="plate"></div>
+                        <div class="layer layer-bottom"></div>
+                        <div class="layer layer-middle"></div>
+                        <div class="layer layer-top"></div>
+                        <div class="icing"></div>
+                        <div class="drip drip1"></div>
+                        <div class="drip drip2"></div>
+                        <div class="drip drip3"></div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <div class="candle-body"></div>
+                        </div>
+                        <div class="sprinkles"></div>
+                    </div>
+                    <p class="cake-message">Make a wish, my love! 💫</p>
+                    <button id="beginWishBtn" class="wish-btn">
+                        🕯️ Begin the Wish 🕯️
+                    </button>
+                </div>
+            </div>
+
+            <!-- FIREWORKS WISH PAGE (Hidden initially) -->
+            <div id="fireworksPage" class="fireworks-section hidden">
+                <div class="fireworks-container">
+                    <canvas id="fireworksCanvas"></canvas>
+                    <div class="wish-message-container">
+                        <h1 class="wish-title">🎉 HAPPY BIRTHDAY BAVA❤️! 🎉</h1>
+                        <p class="wish-text">Wishing you the happiest year ahead, my love</p>
+                        <p class="wish-text-small">You deserve all the joy in the world ❤️</p>
+                    </div>
+                    <div class="fireworks-controls">
+                        <button id="celebrateLoveBtn" class="celebrate-btn">
+                            💑 Celebrate Our Love 💑
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ENVELOPE LOVE LETTER SECTION (Hidden initially) -->
+            <div id="envelopeSection" class="envelope-section hidden">
+                <div class="envelope-container">
+                    <h3 class="envelope-title">A Letter From My Heart 💌</h3>
+                    <div id="envelope" class="envelope">
+                        <div class="envelope-flap" id="envelopeFlap"></div>
+                        <div class="envelope-body">
+                            <div class="envelope-heart">❤️</div>
+                            <p class="envelope-instruction">Click on the envelope to open</p>
+                        </div>
+                    </div>
+                    
+                    <!-- LOVE LETTER (Hidden until envelope clicked) -->
+                    <div id="loveLetter" class="love-letter hidden">
+                        <div class="letter-content">
+                            <h4 class="letter-greeting">My Dearest Bava ❤️,</h4>
+                            <p class="letter-paragraph">
+                                On your special day, I just want you to know how much you mean to me. 
+                                You came into my life and made everything brighter, better, and more beautiful.
+                            </p>
+                            <p class="letter-paragraph">
+                                I love the way you laugh, the way you get excited about little things, 
+                                and the way you care for everyone around you. You have the purest heart.
+                            </p>
+                            <p class="letter-paragraph highlight-letter">
+                                You are my today and all of my tomorrows.
+                            </p>
+                            <p class="letter-paragraph">
+                                Happy Birthday, my love. Here's to many more birthdays together.
+                                and I LOVE YOU....
+                            </p>
+                            <p class="letter-signature">
+                                Forever yours,<br>
+                                chinnu ❤️
+                            </p>
+                            <div class="letter-stickers">
+                                <span>🥰</span><span>💕</span><span>✨</span><span>💖</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button id="backToStartBtn" class="back-btn hidden">← Back to celebration</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
